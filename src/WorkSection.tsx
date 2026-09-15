@@ -1,7 +1,7 @@
 import ProjectCard from "./ProjectCard";
 
 const WorkSection = () => {
-  const projects = [
+  const projects = [ 
     {
       title: "E-Commerce Platform",
       description: "A modern shopping experience with real-time inventory, seamless checkout, and personalized recommendations.",

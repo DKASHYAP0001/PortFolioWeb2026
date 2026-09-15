@@ -2,11 +2,19 @@ import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const HeroSection = () => {
+
+
+  const dwnLoad_cv = () => {
+
+    window.open('https://drive.google.com/file/d/1CF5hkXqw8sHbIvg5-QsWK3vFS2QRK4rr/view?usp=drive_link', '_blank');
+  }
+
+
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
       {/* Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-glow opacity-50 animate-pulse-glow pointer-events-none" />
-      
+
       <div className="container mx-auto px-6 py-20 relative z-10">
         <div className="max-w-5xl mx-auto text-center">
           {/* Tagline */}
@@ -19,7 +27,7 @@ const HeroSection = () => {
           {/* Main Heading */}
           <h1 className="font-display font-bold leading-[0.9] tracking-tight mb-8">
             <span className="block text-5xl md:text-7xl lg:text-8xl animate-fade-up opacity-0" style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}>
-              Hi, I'm <span className="text-gradient">John Doe</span>
+              Hi, I'm <span className="text-gradient">Dev</span>
             </span>
             <span className="block text-4xl md:text-6xl lg:text-7xl text-muted-foreground mt-4 animate-fade-up opacity-0" style={{ animationDelay: "0.3s", animationFillMode: "forwards" }}>
               I craft digital experiences
@@ -28,7 +36,7 @@ const HeroSection = () => {
 
           {/* Description */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12 font-body leading-relaxed animate-fade-up opacity-0" style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}>
-            A passionate developer focused on creating beautiful, functional, and user-centered digital experiences. Currently based in San Francisco.
+            A passionate developer focused on creating beautiful, functional, and user-centered digital experiences. Currently based in Jaipur(Raj).
           </p>
 
           {/* CTA Buttons */}
@@ -37,7 +45,13 @@ const HeroSection = () => {
               View My Work
             </Button>
             <Button variant="outline" size="xl">
-              Download CV
+              {/* Download CV */}
+              <button
+                onClick={dwnLoad_cv}
+                // className="btn"
+              >
+                Download CV
+                </button>
             </Button>
           </div>
         </div>

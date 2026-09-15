@@ -35,7 +35,7 @@ const Navigation = () => {
             href="#"
             className="font-display text-2xl font-bold text-foreground hover:text-primary transition-colors"
           >
-            JD<span className="text-gradient">.</span>
+            DK<span className="text-gradient">.</span>
           </a>
 
           {/* Desktop Navigation */}

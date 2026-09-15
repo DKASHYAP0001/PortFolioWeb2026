@@ -34,7 +34,7 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-6 text-muted-foreground font-body text-lg leading-relaxed">
               <p>
-                With over 5 years of experience in web development and design, I specialize in creating digital products that not only look stunning but also deliver exceptional user experiences.
+                With over 3 years of experience in web development and design, I specialize in creating digital products that not only look stunning but also deliver exceptional user experiences.
               </p>
               <p>
                 My approach combines technical expertise with creative thinking, ensuring every project I work on achieves its goals while pushing the boundaries of what's possible.
@@ -44,15 +44,15 @@ const AboutSection = () => {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-8 mt-12 pt-12 border-t border-border">
               <div>
-                <span className="text-3xl md:text-4xl font-display font-bold text-gradient">5+</span>
+                <span className="text-3xl md:text-4xl font-display font-bold text-gradient">3+</span>
                 <p className="text-muted-foreground text-sm mt-2">Years Experience</p>
               </div>
               <div>
-                <span className="text-3xl md:text-4xl font-display font-bold text-gradient">50+</span>
+                <span className="text-3xl md:text-4xl font-display font-bold text-gradient">30+</span>
                 <p className="text-muted-foreground text-sm mt-2">Projects Completed</p>
               </div>
               <div>
-                <span className="text-3xl md:text-4xl font-display font-bold text-gradient">30+</span>
+                <span className="text-3xl md:text-4xl font-display font-bold text-gradient">15+</span>
                 <p className="text-muted-foreground text-sm mt-2">Happy Clients</p>
               </div>
             </div>

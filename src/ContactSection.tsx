@@ -6,19 +6,19 @@ const ContactSection = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "john.doe@example.com",
-      href: "mailto:john.doe@example.com",
+      value: "devkashyap2986@gmail.com",
+      href: "mailto:devkashyap2986@gmail.com",
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
+      value: "+91 6378523943",
+      href: "tel:+91 6378523943",
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Jaipur Rajasthan (Bharat)",
       href: "#",
     },
   ];
@@ -27,17 +27,17 @@ const ContactSection = () => {
     {
       icon: Github,
       label: "GitHub",
-      href: "https://github.com",
+      href: "https://github.com/DKASHYAP0001",
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: "https://linkedin.com",
+      href: "https://www.linkedin.com/in/devendra-kashyap0001/",
     },
     {
       icon: Twitter,
       label: "Twitter",
-      href: "https://twitter.com",
+      href: "https://x.com/DKASHYAP0001",
     },
   ];
 

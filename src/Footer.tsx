@@ -9,11 +9,11 @@ const Footer = () => {
             href="#"
             className="font-display text-2xl font-bold text-foreground hover:text-primary transition-colors"
           >
-            JD<span className="text-gradient">.</span>
+            DK<span className="text-gradient">.</span>
           </a>
 
           <p className="text-muted-foreground font-body text-sm flex items-center gap-2">
-            Made with <Heart className="w-4 h-4 text-primary fill-primary" /> by John Doe
+            Made with <Heart className="w-4 h-4 text-primary fill-primary" /> by Devendra Kashyap
           </p>
 
           <p className="text-muted-foreground font-body text-sm">
